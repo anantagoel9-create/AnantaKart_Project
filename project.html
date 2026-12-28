@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AnantaKart - a student shopping website made with HTML and CSS">
+  <title>AnantaKart - Online Shopping</title>
+  <link rel="stylesheet" href="./project.css">
+</head>
+<body>
+ 
+  <header class="topbar">
+    <a class="logo" href="#">Ananta<span>Kart</span></a>
+    <form class="search" action="#products" method="get">
+      <label class="hidden" for="q">Search products</label>
+      <input type="search" id="q" name="q" placeholder="Search for products...">
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <nav aria-label="Main Navigation">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#deals">Deals</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#feedback">Contact</a></li>
+    </ul>
+  </nav>
+ 
+  <main>
+    <section class="banner">
+      <h1>Big College Sale</h1>
+      <p>Up to <mark>50% off</mark> on gadgets, fashion and books</p>
+      <a class="btn" href="#products">Shop Now</a>
+    </section>
+ 
+    <section id="products">
+      <h2>Top Products</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="pic electronics" role="img" aria-label="Wireless Headphones">🎧</div>
+          <h3>Wireless Headphones</h3>
+          <p><strong>&#8377;999</strong> <del>&#8377;1,999</del> <span class="off">50% off</span></p>
+          <a class="btn" href="#feedback">Enquire</a>
+        </article>
+        <article class="card">
+          <div class="pic electronics" role="img" aria-label="Smart Watch">⌚</div>
+          <h3>Smart Watch</h3>
+          <p><strong>&#8377;1,499</strong> <del>&#8377;2,999</del> <span class="off">50% off</span></p>
+          <a class="btn" href="#feedback">Enquire</a>
+        </article>
+        <article class="card">
+          <div class="pic electronics" role="img" aria-label="Smartphone">📱</div>
+          <h3>Smartphone</h3>
+          <p><strong>&#8377;9,999</strong> <del>&#8377;12,499</del> <span class="off">20% off</span></p>
+          <a class="btn" href="#feedback">Enquire</a>
+        </article>
+        <article class="card">
+          <div class="pic electronics" role="img" aria-label="Student Laptop">💻</div>
+          <h3>Student Laptop</h3>
+          <p><strong>&#8377;32,999</strong> <del>&#8377;41,249</del> <span class="off">20% off</span></p>
+          <a class="btn" href="#feedback">Enquire</a>
+        </article>
+        <article class="card">
+          <div class="pic fashion" role="img" aria-label="Running Shoes">👟</div>
+          <h3>Running Shoes</h3>
+          <p><strong>&#8377;799</strong> <del>&#8377;1,599</del> <span class="off">50% off</span></p>
+          <a class="btn" href="#feedback">Enquire</a>
+        </article>
+        <article class="card">
+          <div class="pic fashion" role="img" aria-label="Cotton T-Shirt">👕</div>
+          <h3>Cotton T-Shirt</h3>
+          <p><strong>&#8377;299</strong> <del>&#8377;599</del> <span class="off">50% off</span></p>
+          <a class="btn" href="#feedback">Enquire</a>
+        </article>
+        <article class="card">
+          <div class="pic fashion" role="img" aria-label="College Backpack">🎒</div>
+          <h3>College Backpack</h3>
+          <p><strong>&#8377;599</strong> <del>&#8377;999</del> <span class="off">40% off</span></p>
+          <a class="btn" href="#feedback">Enquire</a>
+        </article>
+        <article class="card">
+          <div class="pic books" role="img" aria-label="Web Design Handbook">📘</div>
+          <h3>Web Design Handbook</h3>
+          <p><strong>&#8377;349</strong> <del>&#8377;499</del> <span class="off">30% off</span></p>
+          <a class="btn" href="#feedback">Enquire</a>
+        </article>
+      </div>
+    </section>
+ 
+    <section id="deals">
+      <h2>Today's Deals</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Offers by category</caption>
+          <thead>
+            <tr><th scope="col">Category</th><th scope="col">Item</th><th scope="col">Discount</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="rowgroup" rowspan="2">Electronics</th><td>Headphones</td><td>50%</td></tr>
+            <tr><td>Laptop</td><td>20%</td></tr>
+            <tr><th scope="row">Fashion</th><td>Shoes</td><td>50%</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td colspan="3">Sample prices for a student project</td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+ 
+    <section id="about">
+      <h2>About Us</h2>
+      <div class="about-icon" role="img" aria-label="Shopping bags">🛍️</div>
+      <p>We are prviding products at the best price as no other site is giving.<br>
+        {AnantaKart is a practice project and does not sell real products.}</p>
+      <h3>Why shop here?</h3>
+      <ol>
+        <li>Easy to browse</li>
+        <li>Works on mobile and desktop</li>
+        <li>Categories:
+          <ul>
+            <li>Electronics</li>
+            <li>Fashion</li>
+            <li>Books</li>
+          </ul>
+        </li>
+      </ol>
+      <div class="clear"></div>
+    </section>
+ 
+    <section id="feedback">
+      <h2>Contact Us</h2>
+      <form class="feedback" action="#feedback" method="get">
+        <fieldset>
+          <legend>Your Enquiry</legend>
+ 
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" minlength="3" required>
+ 
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+ 
+          <label for="category">Category</label>
+          <select id="category" name="category" required>
+            <option value="">Choose an option</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+            <option value="books">Books</option>
+          </select>
+ 
+          <p>Have you shopped online before?</p>
+          <input type="radio" id="yes" name="before" value="yes" required>
+          <label class="inline" for="yes">Yes</label>
+          <input type="radio" id="no" name="before" value="no">
+          <label class="inline" for="no">No</label>
+ 
+          <label for="msg">Message</label>
+          <textarea id="msg" name="message" rows="4" required></textarea>
+ 
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+ 
+  <footer>
+    <p><a href="#">Back to top &uarr;</a></p>
+    <p>&copy; 2026 AnantaKart | Thank you for choosing our site | Visit Again</p>
+  </footer>
+ 
+</body>
+</html>
